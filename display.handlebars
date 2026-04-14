@@ -1,0 +1,32 @@
+
+<h1>Data List</h1>
+
+{{#if user}}
+<h3>👋 Welcome {{user.name}}</h3>
+<a href="/logout">Logout</a>
+
+<script>
+    alert("Welcome {{user.name}} 👋");
+</script>
+{{/if}}
+
+<br><br>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Message</th>
+    </tr>
+
+    {{#each users}}
+    <tr>
+        <td>{{this.name}}</td>
+        <td>{{this.email}}</td>
+        <td>{{this.message}}</td>
+    </tr>
+    {{/each}}
+</table>
+
+<br>
+<a href="/">Go Back</a>

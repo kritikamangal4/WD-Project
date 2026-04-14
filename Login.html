@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+
+<style>
+
+/* BACKGROUND */
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#9aa5ba,#9cb9db);
+}
+
+/* GLASS CARD */
+.container{
+    width:350px;
+    padding:30px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+    color:white;
+}
+
+/* TITLE */
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* INPUT */
+.input-box{
+    margin-bottom:15px;
+    position:relative;
+}
+
+.input-box input{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+}
+
+/* TOGGLE */
+.toggle{
+    position:absolute;
+    right:10px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+}
+
+/* BUTTON */
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* MESSAGE */
+#msg{
+    margin-top:10px;
+    text-align:center;
+    font-size:14px;
+    color:#0e0303;
+}
+
+/* OPTIONS */
+.options{
+    display:flex;
+    justify-content:space-between;
+    font-size:13px;
+    margin-bottom:10px;
+}
+
+a{
+    color:#020f13;
+    text-decoration:none;
+}
+
+p{
+    text-align:center;
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Welcome Back</h2>
+
+<div class="input-box">
+<input type="email" id="email" placeholder="Enter Email">
+</div>
+
+<div class="input-box">
+<input type="password" id="password" placeholder="Enter Password">
+<span class="toggle" onclick="togglePassword()">👁️</span>
+</div>
+
+<div class="options">
+<label><input type="checkbox" id="remember"> Remember Me</label>
+<a href="#">Forgot?</a>
+</div>
+
+<button onclick="login()">Login</button>
+
+<p id="msg"></p>
+
+<p>Don't have account? <a href="signup.html">Register</a></p>
+
+</div>
+
+<script>
+
+// SHOW/HIDE PASSWORD
+function togglePassword(){
+    let pass = document.getElementById("password");
+    pass.type = pass.type === "password" ? "text" : "password";
+}
+
+// LOGIN FUNCTION
+function login(){
+
+let email = document.getElementById("email").value;
+let password = document.getElementById("password").value;
+let msg = document.getElementById("msg");
+
+// stored data
+let savedEmail = localStorage.getItem("email");
+let savedPassword = localStorage.getItem("password");
+
+// validation
+if(email === "" || password === ""){
+    msg.innerText = "⚠️ Fill all fields";
+    return;
+}
+
+// check credentials
+if(email === savedEmail && password === savedPassword){
+
+    localStorage.setItem("login", true);
+
+    // remember me
+    if(document.getElementById("remember").checked){
+        localStorage.setItem("rememberEmail", email);
+    }
+
+    msg.style.color = "lightgreen";
+    msg.innerText = "✅ Login Successful";
+
+    setTimeout(()=>{
+        window.location.href="Home.html";
+    },1000);
+
+}else{
+    msg.innerText = "❌ Invalid Email or Password";
+}
+
+// auto fill email if remembered
+window.onload = function(){
+    let remembered = localStorage.getItem("rememberEmail");
+    if(remembered){
+        document.getElementById("email").value = remembered;
+    }
+}
+
+}
+
+</script>
+
+</body>
+</html>

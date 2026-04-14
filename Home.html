@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* BODY */
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(120deg,#e3f2fd,#e1f5fe,#e0f7fa);
+    color:#111;
+}
+
+/* NAVBAR */
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(255,255,255,0.4);
+    backdrop-filter:blur(12px);
+    padding:15px 30px;
+    z-index:1000;
+
+    display:flex;              /* ⭐ IMPORTANT */
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* MENU */
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+    margin:0;
+    padding:0;
+    flex-wrap:wrap;
+}
+
+/* LINKS */
+nav a{
+    text-decoration:none;
+    color:#111;
+    font-weight:500;
+    transition:0.3s;
+    padding:5px 10px;
+    border-radius:10px;
+}
+
+nav a:hover{
+    background:rgba(0,0,0,0.1);
+}
+
+/* RIGHT SIDE (LOGIN / PROFILE) */
+#userSection{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+/* PROFILE ICON */
+#profileLetter{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:#2196f3;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    cursor:pointer;
+    text-transform:uppercase;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:30px 20px;
+}
+
+/* SEARCH BAR */
+.search-box{
+    margin-top:20px;
+}
+
+.search-box input{
+    width:300px;
+    padding:10px;
+    border-radius:20px;
+    border:1px solid #ccc;
+    outline:none;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+    padding:40px 60px;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.7);
+    padding:25px;
+    border-radius:25px;
+    border:1px solid #ddd;
+    transition:0.3s;
+    text-align:center;
+}
+
+/* HOVER */
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    background:white;
+}
+
+/* TEXT */
+.card h3{
+    color:#0d47a1;
+}
+
+.card p{
+    color:#555;
+    font-size:14px;
+}
+
+/* BUTTON */
+.apply-btn{
+    margin-top:15px;
+    padding:8px 20px;
+    border:none;
+    border-radius:25px;
+    background:linear-gradient(45deg,#2196f3,#21cbf3);
+    color:white;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(255,255,255,0.6);
+    margin-top:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+<ul class="nav-links">
+<li><a href="home.html">Home</a></li>
+<li><a href="iit.html">IIT</a></li>
+<li><a href="nit.html">NIT</a></li>
+<li><a href="startup.html">Startup</a></li>
+<li><a href="private.html">Private</a></li>
+<li><a href="international.html">International</a></li>
+<li><a href="research.html">Research</a></li>
+<li><a href="freelance.html">Freelancing</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="hackathon.html">Hackathon</a></li>
+<li><a href="scholarship.html">Scholarship</a></li>
+</ul>
+
+<div id="userSection">
+    <a href="login.html" id="loginBtn">Login</a>
+
+    <div id="profile" style="display:none;">
+        <div id="profileLetter"></div>
+    </div>
+</div>
+
+</nav>
+<!-- HERO -->
+<div class="hero">
+<h1>Explore Opportunities</h1>
+
+<div class="search-box">
+<input type="text" id="search" placeholder="Search opportunities...">
+</div>
+</div>
+
+<!-- CARDS -->
+<div class="cards" id="cards">
+
+<div class="card">
+<h3>Open Source Internship</h3>
+<p>Work on real-world projects and contribute globally.</p>
+<button class="apply-btn" onclick="openPage('opensource.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>IIT Internship</h3>
+<p>Research internships by IITs.</p>
+<button class="apply-btn" onclick="openPage('iit.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>NIT Internship</h3>
+<p>Summer research programs by NITs.</p>
+<button class="apply-btn" onclick="openPage('nit.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>Government Internship</h3>
+<p>Work with ministries and PSUs.</p>
+<button class="apply-btn" onclick="openPage('government.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>Hackathons</h3>
+<p>Participate in coding competitions.</p>
+<button class="apply-btn" onclick="openPage('hackathon.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>Scholarships</h3>
+<p>Financial support programs.</p>
+<button class="apply-btn" onclick="openPage('scholarship.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>Private Internships</h3>
+<p>Internships offered by companies like Google, Amazon, Infosys.</p>
+<button class="apply-btn" onclick="openPage('private.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>Startup Internships</h3>
+<p>Work with startups and gain real-world experience.</p>
+<button class="apply-btn" onclick="openPage('startup.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>International Internships</h3>
+<p>Opportunities to work abroad.</p>
+<button class="apply-btn" onclick="openPage('international.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>Research Programs</h3>
+<p>Join research projects.</p>
+<button class="apply-btn" onclick="openPage('research.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>Online Courses</h3>
+<p>Learn new skills online.</p>
+<button class="apply-btn" onclick="openPage('courses.html')">Apply Now</button>
+</div>
+
+<div class="card">
+<h3>Freelancing</h3>
+<p>Earn money with freelance work.</p>
+<button class="apply-btn" onclick="openPage('freelance.html')">Apply Now</button>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Internship Finder
+</footer>
+
+<script>
+
+/* OPEN PAGE */
+function openPage(page){
+    window.location.href = page;
+}
+
+/* SEARCH */
+document.getElementById("search").addEventListener("keyup", function(){
+    let value = this.value.toLowerCase();
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        let text = card.innerText.toLowerCase();
+        card.style.display = text.includes(value) ? "block" : "none";
+    });
+});
+
+</script>
+<script src="script.js"></script>
+</body>
+</html>

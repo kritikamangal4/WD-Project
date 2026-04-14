@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IIT Internships</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(120deg,#e3f2fd,#e1f5fe,#e0f7fa);
+    color:#111;
+}
+
+/* NAV */
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(255,255,255,0.4);
+    backdrop-filter:blur(12px);
+    padding:15px;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+    margin:0;
+    padding:0;
+    flex-wrap:wrap;
+}
+
+nav a{
+    text-decoration:none;
+    color:#111;
+    font-weight:500;
+    transition:0.3s;
+    padding:5px 10px;
+    border-radius:10px;
+}
+
+nav a:hover{
+    background:rgba(0,0,0,0.1);
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+/* SECTION */
+.section{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+.item{
+    background:rgba(255,255,255,0.5);
+    margin:15px 0;
+    padding:20px;
+    border-left:6px solid #2196f3;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.item:hover{
+    transform:translateX(10px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* BADGE */
+.badge{
+    display:inline-block;
+    padding:3px 10px;
+    font-size:12px;
+    background:#2196f3;
+    border-radius:20px;
+    color:white;
+    margin-bottom:5px;
+}
+
+
+/* BUTTON */
+button{
+    margin-top:10px;
+    padding:8px 15px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(45deg,#2196f3,#21cbf3);
+    color:white;
+    cursor:pointer;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 30px;
+}
+
+/* UL ko horizontal banana */
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:15px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+}
+
+/* profile section */
+#userSection{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+#profileLetter{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:#2196f3;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    cursor:pointer;
+    text-transform:uppercase;
+}
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+<ul class="nav-links">
+<li><a href="home.html">Home</a></li>
+<li><a href="iit.html">IIT</a></li>
+<li><a href="nit.html">NIT</a></li>
+<li><a href="startup.html">Startup</a></li>
+<li><a href="private.html">Private</a></li>
+<li><a href="international.html">International</a></li>
+<li><a href="research.html">Research</a></li>
+<li><a href="freelance.html">Freelancing</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="hackathon.html">Hackathon</a></li>
+<li><a href="scholarship.html">Scholarship</a></li>
+</ul>
+
+<div id="userSection">
+    <a href="login.html" id="loginBtn">Login</a>
+
+    <div id="profile" style="display:none;">
+        <div id="profileLetter"></div>
+    </div>
+</div>
+
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<h1>IIT Internships</h1>
+<p>Explore research and summer internship programs offered by IITs</p>
+</div>
+
+<!-- CONTENT -->
+<div class="section">
+
+<div class="item">
+<span class="badge">🔥 Popular</span>
+<h2>IIT Bombay Summer Internship</h2>
+<p>Research internship program for engineering students in various domains.</p>
+
+<a href="https://www.iitb.ac.in/en/education/summer-internship" target="_blank">
+    <button>Apply</button>
+</a>
+
+</div>
+
+<div class="item">
+<span class="badge">⭐ Top</span>
+<h2>IIT Delhi Summer Internship</h2>
+<p>Work with professors on real-world research and technical projects.</p>
+<a href="https://home.iitd.ac.in/summer-research-fellowship.php" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">🚀 Research</span>
+<h2>IIT Madras Research Internship</h2>
+<p>Participate in advanced research programs and gain academic experience.</p>
+
+<a href="https://home.iitd.ac.in/summer-research-fellowship.php" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">📊 Data</span>
+<h2>IIT Kanpur SURGE Program</h2>
+<p>Summer Undergraduate Research Grant for engineering students.</p>
+<a href="https://surge.iitk.ac.in/" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">💡 Innovation</span>
+<h2>IIT Kharagpur Internship</h2>
+<p>Work on innovative projects and technical research fields.</p>
+<a href="https://www.iitkgp.ac.in/internships" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">🌐 Multi-domain</span>
+<h2>IIT Roorkee Summer Internship</h2>
+<p>Hands-on experience in multiple engineering and science domains.</p>
+<a href="https://spark.iitr.ac.in/" target="_blank">
+<button>Apply</button>
+</a>
+</div> 
+
+<div class="item">
+<span class="badge">🏆 Elite</span>
+<h2>IIT Hyderabad Summer Internship</h2>
+<p>Research internship in AI, data science and core engineering fields.</p>
+<a href="https://sure.iith.ac.in" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">💻 Tech</span>
+<h2>IIT Gandhinagar SRIP</h2>
+<p>Summer Research Internship Program with stipend and hands-on projects.</p>
+<a href="https://srip.iitgn.ac.in" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">📚 Academic</span>
+<h2>IIT Indore Summer Internship</h2>
+<p>Work on research topics guided by experienced faculty members.</p>
+<a href="https://www.iiti.ac.in/page/summer-internship" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">🔬 Lab Work</span>
+<h2>IIT Ropar Internship</h2>
+<p>Gain practical lab experience in engineering and science research.</p>
+<a href="https://www.iitrpr.ac.in/summer-internship-0" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">🌟 Featured</span>
+<h2>IIT BHU Internship</h2>
+<p>Participate in technical and research-based internship programs.</p>
+<a href="https://www.iitbbs.ac.in/index.php/home/academics/internship-programme/" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">⚡ Trending</span>
+<h2>IIT Mandi Summer Internship</h2>
+<p>Explore modern technologies and interdisciplinary research fields.</p>
+<a href="https://www.iitmandi.ac.in/internships" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">🌍 Global</span>
+<h2>IIT Palakkad Internship</h2>
+<p>Research internship with exposure to global academic collaborations.</p>
+<a href="https://sun.iitpkd.ac.in/" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+<div class="item">
+<span class="badge">🎯 Core</span>
+<h2>IIT Tirupati Internship</h2>
+<p>Hands-on experience in core engineering and applied sciences.</p>
+<a href="https://home.iitd.ac.in/summer-research-fellowship.php" target="_blank">
+<button>Apply</button>
+</a>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 IIT Internship Portal</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

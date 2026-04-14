@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Internship Finder</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(120deg,#e3f2fd,#e1f5fe,#e0f7fa);
+    color:#111;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 60px;
+    background:rgba(255,255,255,0.6);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(0,0,0,0.1);
+}
+
+.logo{
+    font-size:20px;
+    font-weight:600;
+    color:#0d47a1;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:36px;
+    margin-bottom:10px;
+}
+
+.hero p{
+    color:#555;
+    max-width:500px;
+    margin:auto;
+}
+
+/* BUTTONS */
+.buttons{
+    margin-top:30px;
+}
+
+button{
+    margin:10px;
+    padding:10px 25px;
+    border-radius:20px;
+    font-size:14px;
+    cursor:pointer;
+    border:none;
+}
+
+/* PRIMARY */
+.btn-primary{
+    background:linear-gradient(45deg,#2196f3,#21cbf3);
+    color:white;
+}
+
+.btn-primary:hover{
+    background:#1976d2;
+}
+
+/* SECONDARY */
+.btn-secondary{
+    background:white;
+    border:1px solid #ccc;
+}
+
+.btn-secondary:hover{
+    background:#f1f1f1;
+}
+
+/* LATEST SECTION */
+.latest{
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.latest h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* LIST */
+.list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    justify-content:center;
+}
+
+.item{
+    background:rgba(255,255,255,0.6);
+    padding:8px 15px;
+    border-radius:15px;
+    border:1px solid #ddd;
+    font-size:14px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    color:#555;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<div class="logo">Internship Finder</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+
+<h1>Find the Right Opportunity</h1>
+
+<p>
+Explore internships, hackathons, scholarships, and research programs in one place.
+</p>
+
+<div class="buttons">
+<button class="btn-primary" onclick="location.href='Registration.html'">Get Started</button>
+<button class="btn-secondary" onclick="location.href='Login.html'">Login</button>
+</div>
+
+</div>
+
+<!-- LATEST -->
+<div class="latest">
+
+<h2>Latest Opportunities</h2>
+
+<div class="list">
+<div class="item">Google Summer of Code</div>
+<div class="item">MLH Fellowship</div>
+<div class="item">IIT Internship</div>
+<div class="item">NIT Internship</div>
+<div class="item">ISRO Internship</div>
+<div class="item">DRDO Internship</div>
+<div class="item">Amazon Internship</div>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Internship Finder
+</footer>
+
+</body>
+</html>

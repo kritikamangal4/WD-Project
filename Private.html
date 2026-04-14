@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Private Internships</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(120deg,#e0f7fa,#b2ebf2,#80deea);
+    color:#111;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(255,255,255,0.4);
+    backdrop-filter:blur(12px);
+    padding:15px;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+    margin:0;
+    padding:0;
+    flex-wrap:wrap;
+}
+
+nav a{
+    text-decoration:none;
+    color:#111;
+    font-weight:500;
+    transition:0.3s;
+    padding:5px 10px;
+    border-radius:10px;
+}
+
+nav a:hover{
+    background:rgba(0,0,0,0.1);
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+/* SECTION */
+.section{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ITEM */
+.item{
+    background:rgba(255,255,255,0.6);
+    margin:15px 0;
+    padding:20px;
+    border-left:6px solid #00acc1;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.item:hover{
+    transform:translateX(10px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* BADGE */
+.badge{
+    display:inline-block;
+    padding:3px 10px;
+    font-size:12px;
+    background:#00acc1;
+    border-radius:20px;
+    color:white;
+    margin-bottom:5px;
+}
+
+/* BUTTON */
+button{
+    margin-top:10px;
+    padding:8px 15px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(45deg,#00acc1,#26c6da);
+    color:white;
+    cursor:pointer;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 30px;
+}
+
+/* UL ko horizontal banana */
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:15px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+}
+
+/* profile section */
+#userSection{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+#profileLetter{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:#2196f3;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    cursor:pointer;
+    text-transform:uppercase;
+}
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+
+<ul class="nav-links">
+<li><a href="home.html">Home</a></li>
+<li><a href="iit.html">IIT</a></li>
+<li><a href="nit.html">NIT</a></li>
+<li><a href="startup.html">Startup</a></li>
+<li><a href="private.html">Private</a></li>
+<li><a href="international.html">International</a></li>
+<li><a href="research.html">Research</a></li>
+<li><a href="freelance.html">Freelancing</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="hackathon.html">Hackathon</a></li>
+<li><a href="scholarship.html">Scholarship</a></li>
+</ul>
+
+<div id="userSection">
+    <a href="login.html" id="loginBtn">Login</a>
+
+    <div id="profile" style="display:none;">
+        <div id="profileLetter"></div>
+    </div>
+</div>
+
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<h1>Private Internships</h1>
+<p>Explore internships offered by top companies and startups</p>
+</div>
+
+<!-- CONTENT -->
+<div class="section">
+
+<div class="item">
+<span class="badge">🔥 Top</span>
+<h2>Google Internship</h2>
+<p>Work on real-world tech projects with one of the top global companies.</p>
+<button>Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">🛒 E-commerce</span>
+<h2>Amazon Internship</h2>
+<p>Gain experience in software development, data analysis and business roles.</p>
+<button>Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">💼 Corporate</span>
+<h2>Microsoft Internship</h2>
+<p>Work on innovative software projects and cutting-edge technologies.</p>
+<button>Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">📱 Social Media</span>
+<h2>Meta Internship</h2>
+<p>Build products and systems used by millions of users worldwide.</p>
+<button>Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">🚀 Startup</span>
+<h2>Startup Internships</h2>
+<p>Work with fast-growing startups and gain hands-on experience.</p>
+<button>Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">💻 IT</span>
+<h2>TCS Internship</h2>
+<p>Internship opportunities in software development and IT services.</p>
+<button>Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">🏢 MNC</span>
+<h2>Infosys Internship</h2>
+<p>Learn industry skills and work on real company projects.</p>
+<button>Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">⚡ Tech</span>
+<h2>Flipkart Internship</h2>
+<p>Gain experience in e-commerce technology and product development.</p>
+<button>Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">📊 Data</span>
+<h2>Deloitte Internship</h2>
+<p>Work in consulting, analytics and business solutions.</p>
+<button>Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">🎯 Design</span>
+<h2>Adobe Internship</h2>
+<p>Work on creative tools, UI/UX and digital products.</p>
+<button>Apply</button>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Private Internship Portal</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

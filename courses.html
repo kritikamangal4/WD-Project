@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Courses</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(120deg,#e3f2fd,#e1f5fe,#e0f7fa);
+    color:#111;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:rgba(255,255,255,0.4);
+    backdrop-filter:blur(12px);
+    padding:15px;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+    margin:0;
+    padding:0;
+    flex-wrap:wrap;
+}
+
+nav a{
+    text-decoration:none;
+    color:#111;
+    font-weight:500;
+    transition:0.3s;
+    padding:5px 10px;
+    border-radius:10px;
+}
+
+nav a:hover{
+    background:rgba(0,0,0,0.1);
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+/* SECTION */
+.section{
+    max-width:900px;
+    margin:auto;
+    padding:20px;
+}
+
+/* ITEM */
+.item{
+    background:rgba(255,255,255,0.5);
+    margin:15px 0;
+    padding:20px;
+    border-left:6px solid #3f51b5;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.item:hover{
+    transform:translateX(10px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* BADGE */
+.badge{
+    display:inline-block;
+    padding:3px 10px;
+    font-size:12px;
+    background:#3f51b5;
+    border-radius:20px;
+    color:white;
+    margin-bottom:5px;
+}
+
+/* BUTTON */
+button{
+    margin-top:10px;
+    padding:8px 15px;
+    border:none;
+    border-radius:20px;
+    background:linear-gradient(45deg,#3f51b5,#7986cb);
+    color:white;
+    cursor:pointer;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:10px 30px;
+}
+
+/* UL ko horizontal banana */
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:15px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+}
+
+/* profile section */
+#userSection{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+#profileLetter{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:#2196f3;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    cursor:pointer;
+    text-transform:uppercase;
+}
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+
+<ul class="nav-links">
+<li><a href="home.html">Home</a></li>
+<li><a href="iit.html">IIT</a></li>
+<li><a href="nit.html">NIT</a></li>
+<li><a href="startup.html">Startup</a></li>
+<li><a href="private.html">Private</a></li>
+<li><a href="international.html">International</a></li>
+<li><a href="research.html">Research</a></li>
+<li><a href="freelance.html">Freelancing</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="hackathon.html">Hackathon</a></li>
+<li><a href="scholarship.html">Scholarship</a></li>
+</ul>
+
+<div id="userSection">
+    <a href="login.html" id="loginBtn">Login</a>
+
+    <div id="profile" style="display:none;">
+        <div id="profileLetter"></div>
+    </div>
+</div>
+
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+<h1>Online Courses</h1>
+<p>Upgrade your skills with top learning platforms</p>
+</div>
+
+<!-- CONTENT -->
+<div class="section">
+
+<div class="item">
+<span class="badge">📚 Learning</span>
+<h2>Coursera Courses</h2>
+<p>Learn from top universities like Stanford and Google.</p>
+<button onclick="window.open('https://www.coursera.org')">Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">🎓 Certification</span>
+<h2>Udemy Courses</h2>
+<p>Affordable courses on coding, design and business.</p>
+<button onclick="window.open('https://www.udemy.com')">Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">💻 Tech</span>
+<h2>edX Courses</h2>
+<p>Professional courses from MIT, Harvard and more.</p>
+<button onclick="window.open('https://www.edx.org')">Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">🚀 Career</span>
+<h2>Google Skill Courses</h2>
+<p>Free certifications and career-oriented programs.</p>
+<button onclick="window.open('https://grow.google')">Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">📊 Data</span>
+<h2>Data Science Courses</h2>
+<p>Learn AI, ML, Data Analytics from top platforms.</p>
+<button onclick="window.open('https://www.kaggle.com/learn')">Apply</button>
+</div>
+
+<div class="item">
+<span class="badge">🌍 Free</span>
+<h2>FreeCodeCamp</h2>
+<p>Completely free coding courses and certifications.</p>
+<button onclick="window.open('https://www.freecodecamp.org')">Apply</button>
+</div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Internship Finder</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
